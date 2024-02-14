@@ -1,8 +1,4 @@
----
-title: StarGazers
-img: images/group.svg
-layout: base.njk
----
+
 
 ![{{title}}]({{img}}){class="img-fluid "}
 
