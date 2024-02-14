@@ -1,7 +1,4 @@
----
-title: Collectibles
-layout: base.njk
----
+
 
 [Big Star Logo](images/logo_bigstar.svg){style="max-width:800px"}
 
